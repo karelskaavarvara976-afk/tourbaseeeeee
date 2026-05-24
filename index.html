@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forest Lodge | Турбаза в лесу</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">🌲 Forest Lodge</div>
+      <nav>
+        <ul>
+          <li><a href="Турбаза.html" class="active">Главная</a></li>
+          <li><a href="cart.html">🛒 Корзина (<span id="cartCount">0</span>)</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Уютные домики в глубине леса</h1>
+        <p>Отдохни от города, погрузись в природу и насладись тишиной</p>
+        <a href="#booking" class="btn btn-primary">Забронировать</a>
+      </div>
+    </section>
+
+    <section class="cabins">
+      <div class="container">
+        <h2>Наши домики</h2>
+        <div class="cabins-grid">
+          <div class="card" data-id="bear" data-name="Медвежий угол" data-price="4500">
+            <img src="https://picsum.photos/id/104/400/300" alt="Домик Медвежий угол">
+            <h3>Медвежий угол</h3>
+            <p>2–4 человека, баня, мангал, вид на озеро</p>
+            <span class="price">от 4500₽/сутки</span>
+            <div class="card-buttons">
+              <a href="#booking" class="btn btn-outline">Выбрать</a>
+              <button class="btn btn-cart add-to-cart">В корзину</button>
+            </div>
+          </div>
+          <div class="card" data-id="song" data-name="Лесная песня" data-price="3800">
+            <img src="https://picsum.photos/id/15/400/300" alt="Домик Лесная песня">
+            <h3>Лесная песня</h3>
+            <p>2 человека, терраса, камин, wi-fi</p>
+            <span class="price">от 3800₽/сутки</span>
+            <div class="card-buttons">
+              <a href="#booking" class="btn btn-outline">Выбрать</a>
+              <button class="btn btn-cart add-to-cart">В корзину</button>
+            </div>
+          </div>
+          <div class="card" data-id="pine" data-name="Сосновый бор" data-price="7900">
+            <img src="https://picsum.photos/id/169/400/300" alt="Домик Сосновый бор">
+            <h3>Сосновый бор</h3>
+            <p>6 человек, сауна, беседка, бильярд</p>
+            <span class="price">от 7900₽/сутки</span>
+            <div class="card-buttons">
+              <a href="#booking" class="btn btn-outline">Выбрать</a>
+              <button class="btn btn-cart add-to-cart">В корзину</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages">
+      <div class="container">
+        <h2>Почему выбирают нас</h2>
+        <div class="advantages-flex">
+          <div class="adv-item">🌿 Экологичные материалы</div>
+          <div class="adv-item">🔥 Уютные печи и камины</div>
+          <div class="adv-item">🚣 Прокат снаряжения</div>
+          <div class="adv-item">🐕 Разрешены питомцы</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <h2>Отзывы гостей</h2>
+        <div class="slider-container">
+          <div class="review-card" id="reviewCard"></div>
+          <div class="slider-controls">
+            <button class="slider-btn prev" id="prevReview">←</button>
+            <div class="slider-dots" id="reviewDots"></div>
+            <button class="slider-btn next" id="nextReview">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking">
+      <div class="container">
+        <h2>Забронируйте домик сейчас</h2>
+        <p>Оставьте заявку, и мы свяжемся с вами в ближайшее время</p>
+        <form id="bookingForm" class="booking-form">
+          <input type="text" id="name" placeholder="Ваше имя" required>
+<input type="tel" id="phone" placeholder="Телефон" required>
+          <select id="cabinSelect">
+            <option value="Медвежий угол">Медвежий угол</option>
+            <option value="Лесная песня">Лесная песня</option>
+            <option value="Сосновый бор">Сосновый бор</option>
+          </select>
+          <input type="date" id="date" required>
+          <button type="submit" class="btn btn-primary">Отправить заявку</button>
+        </form>
+        <div id="formMessage"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <div>© <span id="currentYear"></span> Forest Lodge | Лесная турбаза</div>
+      <div>📞 +7 (999) 123-45-67 | 📧 hello@forestlodge.ru</div>
+      <div>
+        <a href="Турбаза.html">Главная</a> | 
+        <a href="cart.html">Корзина</a> | 
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

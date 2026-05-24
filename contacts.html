@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты | Forest Lodge</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">🌲 Forest Lodge</div>
+      <nav>
+        <ul>
+          <li><a href="Турбаза.html">Главная</a></li>
+          <li><a href="cart.html">🛒 Корзина (<span id="cartCount">0</span>)</a></li>
+          <li><a href="contacts.html" class="active">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Как нас найти</h1>
+      </div>
+    </section>
+
+    <section class="contacts-info">
+      <div class="container contacts-flex">
+        <div class="contacts-details">
+          <h2>Свяжитесь с нами</h2>
+          <p>📍 Адрес: Ленинградская область, Приозерский р-н, лесной массив «Тихий», д. 5</p>
+          <p>📞 Телефон: <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+          <p>✉️ Email: <a href="mailto:hello@forestlodge.ru">hello@forestlodge.ru</a></p>
+          <p>⏰ Режим работы: круглосуточно, бронирование с 9:00 до 21:00</p>
+        </div>
+        <div class="contact-form">
+          <h3>Напишите нам</h3>
+          <form id="contactForm">
+            <input type="text" id="contactName" placeholder="Имя" required>
+            <input type="email" id="contactEmail" placeholder="Email" required>
+            <textarea rows="4" id="contactMsg" placeholder="Ваше сообщение"></textarea>
+            <button type="submit" class="btn btn-primary">Отправить</button>
+          </form>
+          <div id="contactMessage"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map">
+      <div class="container">
+        <h2>Расположение на карте</h2>
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=30.3%2C60.1%2C30.5%2C60.2&layer=mapnik&marker=60.15%2C30.4" width="100%" height="350" style="border:0;" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <div>© <span id="currentYear"></span> Forest Lodge | Лесная турбаза</div>
+      <div>📞 +7 (999) 123-45-67 | 📧 hello@forestlodge.ru</div>
+      <div>
+        <a href="Турбаза.html">Главная</a> | 
+        <a href="cart.html">Корзина</a> | 
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
